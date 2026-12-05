@@ -240,8 +240,7 @@ a governance audit.
 
 For a requested scientific review or the one final manuscript QA, select only
 the lenses needed by the paper. Stop after that focused pass; recheck a corrected
-defect only when a material change requires it. Review-only work returns findings
-without entering revision. Do not add reviewer rounds to prove no new issue remains.
+defect only when a material change requires it. Do not add reviewer rounds to prove no new issue remains.
 
 ## Lightweight logs
 
