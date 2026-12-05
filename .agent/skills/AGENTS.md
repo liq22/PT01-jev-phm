@@ -5,14 +5,7 @@ in `../AGENTS.md`. Skill files specify only their local purpose and behavior.
 
 ## Routeable primary Skills
 
-A routeable primary Skill must contain:
-
-```text
-Purpose
-Workflow
-Output Contract
-Boundaries
-```
+Structure: [validator](../scripts/validate_agent_skills.py).
 
 Its route is declared only in `ROUTING_MATRIX.md` and the relevant evaluation
 case definitions.
